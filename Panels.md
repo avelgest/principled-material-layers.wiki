@@ -1,4 +1,3 @@
-# Panels
 - [[Material Painting]]
 - [[Active Layer]]
 - [[Layer Stack Channels]]

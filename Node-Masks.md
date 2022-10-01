@@ -13,6 +13,9 @@ in any available Shader Editor.
 All layers except the base layer may have a node mask.<br>
 Multiple layers may use the same node group as a node mask.
 
+Note that node masks do not prevent areas of the mesh from being painted on: 
+they only multiply with the painted alpha.
+
 A node mask may be added in the [[Active Layer panel | active-layer-panel#node-mask]].
 
 ### Apply Node Mask

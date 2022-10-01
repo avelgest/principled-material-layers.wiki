@@ -123,6 +123,12 @@ the RGB channels of a single image.
 **Hide Images** - If checked, the images created by the bake will have names prefixed 
 with '.' to prevent clutter.
 
+### Bake Layers Below
+Bakes all layers below the active layer to a single set of images. The bake settings 
+from the [[Settings | settings-panel#bake-settings]] panel are used. All layers included
+in the bake will have a *down* icon appear next to them in the layer list. Any changes 
+(including painting) made to a baked layer will only be visible once the bake is freed.
+
 ### Apply Layer Stack
 This button is enabled once the layer stack is baked. It deletes the layer stack and
 replaces all *Material Layers* nodes that use it with *Image Texture* nodes, using

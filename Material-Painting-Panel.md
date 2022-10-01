@@ -6,7 +6,9 @@ alt="The Initialize pop-up"
 
 ### The Layer List
 This lists the layers by their order in the layer stack with the base layer at
-the bottom.
+the bottom. 
+
+Layers can be renamed by double clicking on the layer's name.
 
 There are four icons to the right of the layer name:
 - The *node* icon opens the layer's material node group in any available Shader 
@@ -108,12 +110,16 @@ See the [[Baking| Baking#Bake-Layer-Stack]] section for more information.
 
 **Samples** - The number of Cycles samples to use when baking. More samples give a higher 
 quality, but slower bake.
+
 **Use Float** - Use floating-point images for all channels. Some channels (e.g. vector
 channels) always use floating-point images.
+
 **Bake Size** - The size of image to bake to as a percentage of the size of the layer 
 stacks paint layer images.
+
 **Channels Share Images** - If checked, up to 3 scalar channels may be packed in to 
 the RGB channels of a single image.
+
 **Hide Images** - If checked, the images created by the bake will have names prefixed 
 with '.' to prevent clutter.
 

@@ -8,7 +8,7 @@ of the [[Material Painting Panel]].
 
 ### Bake Layer
 Bakes the material of the active layer using the settings given in the 
-*Bake Settings* section of the [[Settings]] panel. 
+*Bake Settings* section of the [[Settings | settings-panel]] panel. 
 
 See [[Baking|Baking#Bake-Layer]] for more information.
 

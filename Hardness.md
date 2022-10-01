@@ -25,4 +25,5 @@ single scalar value.
 The hardness of a layer's channel may be set in the 
 [[Active Layer Panel | active-layer-panel#hardness]] when the layer is selected. 
 When a channel's hardness is set to *Default* the value for that
-channel set in the [[Layer Stack Channels | layer-stack-channels-panel#hardness]] panel is used. 
+channel set in the [[Layer Stack Channels | layer-stack-channels-panel#default-hardness]]
+panel is used. 

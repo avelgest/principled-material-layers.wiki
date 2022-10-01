@@ -11,7 +11,7 @@ painted and its properties (node mask, blend modes etc.) can be edited as normal
 made to its node tree will not be visible until the bake is freed.
 
 ### Bake Layers Below
-Found in the [[Material Painting Panel]].
+Found in the [[Material Painting Panel | material-painting-panel#bake-layers-below]].
 
 Uses the bake settings in the [[Settings Panel | settings-panel#bake-settings]].
 
@@ -20,7 +20,7 @@ The baked layers will have an icon appear next to their name in the *Material Pa
 any changes made to them (including painting) will only appear once the bake is freed.
 
 ### Bake Layer Stack
-Found in the [[Material Painting Panel]].
+Found in the [[Material Painting Panel | material-painting-panel#bake-layer-stack]].
 
 Bakes the entire layer stack to a single set of images. Whilst baked
 performance improves significantly, but changes made to any part of the layer stack will only 
@@ -29,7 +29,8 @@ currently being edited, but may be edited in the future. If the layer stack is c
 with *Apply Layer Stack* can be used to make the bake permanent. 
 
 ### Apply Layer Stack
-Found in the [[Material Painting Panel]]. Only becomes available once the layer stack is baked.
+Found in the [[Material Painting Panel | material-painting-panel#apply-layer-stack]].
+Only becomes available once the layer stack is baked.
 
 *Apply Layer Stack* deletes the layer stack and replaces all *Material Layers* nodes that use 
 the layer stack with *Image Texture* nodes. The images used are those produced by the last 

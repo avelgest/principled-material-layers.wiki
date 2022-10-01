@@ -70,7 +70,7 @@ Use tiled images (UDIMs).
 Select which channels should initially be enabled on the layer stack. Each channel will 
 have a corresponding output on the *Material Layers* node that matches an input socket on 
 the node that the layer stack is initialized against. Channels may be enabled/disabled 
-or added/removed at any time in the [[Layer Stack Channels]] panel.
+or added/removed at any time in the [[Layer Stack Channels | layer-stack-channels-panel]] panel.
 
 
 
@@ -80,7 +80,7 @@ src="https://user-images.githubusercontent.com/111190478/192415300-f998ec16-6529
 alt="After initialization with five channels"
 />
 
-The [[Material Painting]] panel contains a list of the layer stack's current layers.
+The [[Material Painting | material-painting-panel]] panel contains a list of the layer stack's current layers.
 Initially the layer stack contains only the base layer. This is a special fill layer that 
 cannot be moved, deleted, or disabled and always contains all of the layer stack's enabled channels. 
 
@@ -88,7 +88,7 @@ Like other layers the base layer's material can be edited by clicking the node i
 the right of the layer name or the *Edit Nodes* button below. This will open the layer's
 material as a node group in any unpinned Shader Editor area. 
 
-Small changes to individual channels can be made by selecting the channel in the [[Active Layer]]
+Small changes to individual channels can be made by selecting the channel in the [[Active Layer | active-layer-panel]]
 panel and using the socket buttons at the bottom of the panel.
  
 To add a new layer press the *+* button to the side of the layers list. 
@@ -130,8 +130,9 @@ with the channels on the layer stack to estimate compatibility.
 
 When replacing a layer's material the *Channels* option selects which channels of the material will
 be used. The default is *Modified or Enabled* which uses any channel that is enabled in the 
-[[Layer Stack Channels]] panel or that the imported material has a non-default value for. 
-See [here]() for more information.
+[[Layer Stack Channels | layer-stack-channels-panel]] panel or that the imported material has
+a non-default value for. 
+See [[here | material-painting-panel#replace-layer-material]] for more information.
 
 Note that replacing a layer's material creates a copy of that materials node tree, hence changes made
 to the layer's node tree will not affect the original material and vice-versa.
@@ -171,7 +172,7 @@ currently being edited, but may be edited in the future. If the layer stack is c
 with *Apply Layer Stack* can be used to make the bake permanent. 
 
 The settings used for the *Bake Layer* and *Bake Layers Below Active* operators can be found in
-the [[Settings]] panel.
+the [[Settings | settings-panel]] panel.
 
 ## Applying the Layer Stack
 After baking the layer stack the *Apply Layer Stack* operator becomes available. This deletes the 
